@@ -1,7 +1,7 @@
 package histoire;
 
-import personnages.Commercant;
 import personnages.Humain;
+import personnages.Commercant;
 import personnages.Ronin;
 import personnages.Yakuza;
 
@@ -29,6 +29,8 @@ public class HistoireTP4 {
 		Ronin ronin = new Ronin("Roro", "shochu", 60);
 		ronin.direBonjour();
 		ronin.donner(commercant);
+		
+		ronin.provoquer(yakuza);
 
 	}
 

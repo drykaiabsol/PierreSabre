@@ -3,7 +3,7 @@ package personnages;
 public class Humain {
 	private String nom;
 	private String boissonFavorite;
-	private int argent;
+	protected int argent;
 
 	public Humain(String nom, String boissonFavorite, int argent) {
 		this.nom = nom;
@@ -45,10 +45,10 @@ public class Humain {
 
 	public void acheter(String bien, int prix) {
 		if (this.argent >= prix) {
-			parler("J'ai " + argent + " sous en poche. Je vais pouvoir m'offrir un " + bien + " à " + prix + " sous. ");
+			parler("J'ai " + argent + " sous en poche. Je vais pouvoir m'offrir un " + bien + " ï¿½ " + prix + " sous. ");
 			perdreArgent(prix);
 		} else {
-			parler("Je n'ai plus que " + argent + " sous en poche. Je ne peux même pas m'offrir un " + bien + " à "
+			parler("Je n'ai plus que " + argent + " sous en poche. Je ne peux mï¿½me pas m'offrir un " + bien + " ï¿½ "
 					+ prix + " sous. ");
 		}
 
